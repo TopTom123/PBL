@@ -1,0 +1,2891 @@
+{
+  "version": 1,
+  "description": "Seed data for the AI co-development knowledge graph demo.",
+  "node_count": 319,
+  "edge_count": 321,
+  "nodes": [
+    {
+      "name": "数据结构",
+      "node_type": "课程"
+    },
+    {
+      "name": "操作系统",
+      "node_type": "课程"
+    },
+    {
+      "name": "计算机网络",
+      "node_type": "课程"
+    },
+    {
+      "name": "OSI七层模型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "TCP/IP协议",
+      "node_type": "知识点"
+    },
+    {
+      "name": "IP地址与子网",
+      "node_type": "知识点"
+    },
+    {
+      "name": "物理层与数据链路层",
+      "node_type": "知识点"
+    },
+    {
+      "name": "网络层与路由",
+      "node_type": "知识点"
+    },
+    {
+      "name": "传输层TCP/UDP",
+      "node_type": "知识点"
+    },
+    {
+      "name": "应用层协议",
+      "node_type": "知识点"
+    },
+    {
+      "name": "网络安全",
+      "node_type": "知识点"
+    },
+    {
+      "name": "计算机组成原理",
+      "node_type": "课程"
+    },
+    {
+      "name": "计算机系统概论",
+      "node_type": "知识点"
+    },
+    {
+      "name": "数据的表示与运算",
+      "node_type": "知识点"
+    },
+    {
+      "name": "存储系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "指令系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "中央处理器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "总线结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "输入输出系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "流水线技术",
+      "node_type": "知识点"
+    },
+    {
+      "name": "三次握手",
+      "node_type": "知识点"
+    },
+    {
+      "name": "SYN/ACK 交互流程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "半连接队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "四次挥手",
+      "node_type": "知识点"
+    },
+    {
+      "name": "TIME_WAIT 状态",
+      "node_type": "知识点"
+    },
+    {
+      "name": "CLOSE_WAIT 状态",
+      "node_type": "知识点"
+    },
+    {
+      "name": "流量控制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "滑动窗口",
+      "node_type": "知识点"
+    },
+    {
+      "name": "拥塞控制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "慢启动",
+      "node_type": "知识点"
+    },
+    {
+      "name": "拥塞避免",
+      "node_type": "知识点"
+    },
+    {
+      "name": "快重传与快恢复",
+      "node_type": "知识点"
+    },
+    {
+      "name": "CIDR 无类别域间路由",
+      "node_type": "知识点"
+    },
+    {
+      "name": "前缀聚合",
+      "node_type": "知识点"
+    },
+    {
+      "name": "子网划分示例",
+      "node_type": "知识点"
+    },
+    {
+      "name": "VLSM 变长子网",
+      "node_type": "知识点"
+    },
+    {
+      "name": "NAT 网络地址转换",
+      "node_type": "知识点"
+    },
+    {
+      "name": "静态 NAT",
+      "node_type": "知识点"
+    },
+    {
+      "name": "动态 NAT",
+      "node_type": "知识点"
+    },
+    {
+      "name": "PAT 端口复用",
+      "node_type": "知识点"
+    },
+    {
+      "name": "对称加密",
+      "node_type": "知识点"
+    },
+    {
+      "name": "AES",
+      "node_type": "知识点"
+    },
+    {
+      "name": "DES",
+      "node_type": "知识点"
+    },
+    {
+      "name": "非对称加密",
+      "node_type": "知识点"
+    },
+    {
+      "name": "RSA",
+      "node_type": "知识点"
+    },
+    {
+      "name": "ECC 椭圆曲线",
+      "node_type": "知识点"
+    },
+    {
+      "name": "数字证书",
+      "node_type": "知识点"
+    },
+    {
+      "name": "X.509 证书",
+      "node_type": "知识点"
+    },
+    {
+      "name": "CA 证书链",
+      "node_type": "知识点"
+    },
+    {
+      "name": "运算器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "ALU 算术逻辑单元",
+      "node_type": "知识点"
+    },
+    {
+      "name": "累加器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "控制器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "硬布线控制器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "微程序控制器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "寄存器组",
+      "node_type": "知识点"
+    },
+    {
+      "name": "通用寄存器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "程序计数器 PC",
+      "node_type": "知识点"
+    },
+    {
+      "name": "指令寄存器 IR",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Cache 高速缓存",
+      "node_type": "知识点"
+    },
+    {
+      "name": "直接映射",
+      "node_type": "知识点"
+    },
+    {
+      "name": "组相联映射",
+      "node_type": "知识点"
+    },
+    {
+      "name": "替换算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "主存",
+      "node_type": "知识点"
+    },
+    {
+      "name": "DRAM",
+      "node_type": "知识点"
+    },
+    {
+      "name": "SRAM",
+      "node_type": "知识点"
+    },
+    {
+      "name": "辅存",
+      "node_type": "知识点"
+    },
+    {
+      "name": "磁盘",
+      "node_type": "知识点"
+    },
+    {
+      "name": "固态硬盘 SSD",
+      "node_type": "知识点"
+    },
+    {
+      "name": "流水线冒险",
+      "node_type": "知识点"
+    },
+    {
+      "name": "结构冒险",
+      "node_type": "知识点"
+    },
+    {
+      "name": "数据冒险",
+      "node_type": "知识点"
+    },
+    {
+      "name": "控制冒险",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分支预测",
+      "node_type": "知识点"
+    },
+    {
+      "name": "静态预测",
+      "node_type": "知识点"
+    },
+    {
+      "name": "动态预测",
+      "node_type": "知识点"
+    },
+    {
+      "name": "乱序执行",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Tomasulo 算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "重排序缓冲",
+      "node_type": "知识点"
+    },
+    {
+      "name": "绪论与基础",
+      "node_type": "知识点"
+    },
+    {
+      "name": "基本概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "数据与数据元素",
+      "node_type": "知识点"
+    },
+    {
+      "name": "数据类型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "抽象数据类型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "算法定义",
+      "node_type": "知识点"
+    },
+    {
+      "name": "算法特性",
+      "node_type": "知识点"
+    },
+    {
+      "name": "算法设计要求",
+      "node_type": "知识点"
+    },
+    {
+      "name": "伪代码描述",
+      "node_type": "知识点"
+    },
+    {
+      "name": "复杂度分析",
+      "node_type": "知识点"
+    },
+    {
+      "name": "时间复杂度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "空间复杂度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "大O记号",
+      "node_type": "知识点"
+    },
+    {
+      "name": "求阶乘复杂度分析",
+      "node_type": "案例"
+    },
+    {
+      "name": "存储结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "顺序存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "链式存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "索引存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "散列存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "线性表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "线性表定义",
+      "node_type": "知识点"
+    },
+    {
+      "name": "逻辑结构特征",
+      "node_type": "知识点"
+    },
+    {
+      "name": "基本运算",
+      "node_type": "知识点"
+    },
+    {
+      "name": "顺序表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "顺序存储实现",
+      "node_type": "知识点"
+    },
+    {
+      "name": "插入与删除",
+      "node_type": "知识点"
+    },
+    {
+      "name": "随机访问",
+      "node_type": "知识点"
+    },
+    {
+      "name": "通讯录管理",
+      "node_type": "案例"
+    },
+    {
+      "name": "链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "单链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "双向链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "循环链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "静态链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "约瑟夫环问题",
+      "node_type": "案例"
+    },
+    {
+      "name": "顺序表与链表比较",
+      "node_type": "活动"
+    },
+    {
+      "name": "效率对比实验",
+      "node_type": "活动"
+    },
+    {
+      "name": "应用场景讨论",
+      "node_type": "活动"
+    },
+    {
+      "name": "栈与队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "栈的概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "后进先出特性",
+      "node_type": "知识点"
+    },
+    {
+      "name": "顺序栈",
+      "node_type": "知识点"
+    },
+    {
+      "name": "链栈",
+      "node_type": "知识点"
+    },
+    {
+      "name": "栈的应用",
+      "node_type": "知识点"
+    },
+    {
+      "name": "括号匹配",
+      "node_type": "案例"
+    },
+    {
+      "name": "表达式求值",
+      "node_type": "案例"
+    },
+    {
+      "name": "递归与栈",
+      "node_type": "知识点"
+    },
+    {
+      "name": "函数调用栈",
+      "node_type": "知识点"
+    },
+    {
+      "name": "队列的概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "先进先出特性",
+      "node_type": "知识点"
+    },
+    {
+      "name": "循环队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "链队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "双端队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "队列的应用",
+      "node_type": "知识点"
+    },
+    {
+      "name": "银行排队模拟",
+      "node_type": "案例"
+    },
+    {
+      "name": "打印任务调度",
+      "node_type": "案例"
+    },
+    {
+      "name": "广度优先搜索",
+      "node_type": "知识点"
+    },
+    {
+      "name": "串数组与广义表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "串的定义与存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "定长顺序串",
+      "node_type": "知识点"
+    },
+    {
+      "name": "堆分配串",
+      "node_type": "知识点"
+    },
+    {
+      "name": "块链串",
+      "node_type": "知识点"
+    },
+    {
+      "name": "串的模式匹配",
+      "node_type": "知识点"
+    },
+    {
+      "name": "朴素匹配算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "KMP算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "next数组求解",
+      "node_type": "案例"
+    },
+    {
+      "name": "多维数组",
+      "node_type": "知识点"
+    },
+    {
+      "name": "行优先存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "列优先存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "地址计算",
+      "node_type": "知识点"
+    },
+    {
+      "name": "特殊矩阵压缩",
+      "node_type": "知识点"
+    },
+    {
+      "name": "对称矩阵",
+      "node_type": "知识点"
+    },
+    {
+      "name": "三角矩阵",
+      "node_type": "知识点"
+    },
+    {
+      "name": "稀疏矩阵三元组",
+      "node_type": "知识点"
+    },
+    {
+      "name": "十字链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "广义表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "表头表尾",
+      "node_type": "知识点"
+    },
+    {
+      "name": "递归定义",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树与二叉树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树的基本概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "结点与度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "层次与深度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树的性质",
+      "node_type": "知识点"
+    },
+    {
+      "name": "二叉树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "满二叉树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "完全二叉树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "二叉链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "二叉树遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "先序遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "中序遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "后序遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "层序遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "遍历序列恢复树",
+      "node_type": "案例"
+    },
+    {
+      "name": "线索二叉树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "线索化过程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "中序线索",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树与森林",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树的存储",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树与二叉树转换",
+      "node_type": "知识点"
+    },
+    {
+      "name": "森林遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "哈夫曼树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "带权路径长度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "哈夫曼编码",
+      "node_type": "知识点"
+    },
+    {
+      "name": "文本压缩实验",
+      "node_type": "活动"
+    },
+    {
+      "name": "图",
+      "node_type": "知识点"
+    },
+    {
+      "name": "图的基本概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "有向图与无向图",
+      "node_type": "知识点"
+    },
+    {
+      "name": "连通与强连通",
+      "node_type": "知识点"
+    },
+    {
+      "name": "度与路径",
+      "node_type": "知识点"
+    },
+    {
+      "name": "图的存储结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "邻接矩阵",
+      "node_type": "知识点"
+    },
+    {
+      "name": "邻接表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "邻接多重表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "图的遍历",
+      "node_type": "知识点"
+    },
+    {
+      "name": "深度优先搜索",
+      "node_type": "知识点"
+    },
+    {
+      "name": "迷宫寻路",
+      "node_type": "案例"
+    },
+    {
+      "name": "最小生成树",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Prim算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Kruskal算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "网络布线规划",
+      "node_type": "案例"
+    },
+    {
+      "name": "最短路径",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Dijkstra算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "Floyd算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "地图导航模拟",
+      "node_type": "案例"
+    },
+    {
+      "name": "拓扑与关键路径",
+      "node_type": "知识点"
+    },
+    {
+      "name": "AOV网",
+      "node_type": "知识点"
+    },
+    {
+      "name": "拓扑排序",
+      "node_type": "知识点"
+    },
+    {
+      "name": "AOE网",
+      "node_type": "知识点"
+    },
+    {
+      "name": "关键路径",
+      "node_type": "知识点"
+    },
+    {
+      "name": "操作系统概述",
+      "node_type": "知识点"
+    },
+    {
+      "name": "操作系统定义",
+      "node_type": "知识点"
+    },
+    {
+      "name": "资源管理者",
+      "node_type": "知识点"
+    },
+    {
+      "name": "用户接口",
+      "node_type": "知识点"
+    },
+    {
+      "name": "虚拟机视角",
+      "node_type": "知识点"
+    },
+    {
+      "name": "发展历程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "批处理系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分时系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "实时系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分布式系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "系统结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "单体结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "微内核结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分层结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "典型操作系统",
+      "node_type": "案例"
+    },
+    {
+      "name": "Linux内核剖析",
+      "node_type": "案例"
+    },
+    {
+      "name": "Windows体系",
+      "node_type": "案例"
+    },
+    {
+      "name": "鸿蒙系统",
+      "node_type": "案例"
+    },
+    {
+      "name": "进程与线程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "进程概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "进程控制块",
+      "node_type": "知识点"
+    },
+    {
+      "name": "进程状态转换",
+      "node_type": "知识点"
+    },
+    {
+      "name": "进程创建终止",
+      "node_type": "知识点"
+    },
+    {
+      "name": "线程机制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "用户级线程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "内核级线程",
+      "node_type": "知识点"
+    },
+    {
+      "name": "线程池模型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "处理机调度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "先来先服务",
+      "node_type": "知识点"
+    },
+    {
+      "name": "短作业优先",
+      "node_type": "知识点"
+    },
+    {
+      "name": "时间片轮转",
+      "node_type": "知识点"
+    },
+    {
+      "name": "多级反馈队列",
+      "node_type": "知识点"
+    },
+    {
+      "name": "调度算法对比实验",
+      "node_type": "活动"
+    },
+    {
+      "name": "计算平均周转",
+      "node_type": "活动"
+    },
+    {
+      "name": "可视化甘特图",
+      "node_type": "活动"
+    },
+    {
+      "name": "进程同步与通信",
+      "node_type": "知识点"
+    },
+    {
+      "name": "临界区问题",
+      "node_type": "知识点"
+    },
+    {
+      "name": "互斥条件",
+      "node_type": "知识点"
+    },
+    {
+      "name": "忙等待现象",
+      "node_type": "知识点"
+    },
+    {
+      "name": "同步原语",
+      "node_type": "知识点"
+    },
+    {
+      "name": "信号量机制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "管程机制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "条件变量",
+      "node_type": "知识点"
+    },
+    {
+      "name": "经典同步问题",
+      "node_type": "案例"
+    },
+    {
+      "name": "生产者消费者",
+      "node_type": "案例"
+    },
+    {
+      "name": "哲学家就餐",
+      "node_type": "案例"
+    },
+    {
+      "name": "读者写者问题",
+      "node_type": "案例"
+    },
+    {
+      "name": "死锁处理",
+      "node_type": "知识点"
+    },
+    {
+      "name": "死锁四条件",
+      "node_type": "知识点"
+    },
+    {
+      "name": "银行家算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "死锁检测恢复",
+      "node_type": "知识点"
+    },
+    {
+      "name": "进程通信方式",
+      "node_type": "知识点"
+    },
+    {
+      "name": "管道与消息",
+      "node_type": "知识点"
+    },
+    {
+      "name": "共享内存",
+      "node_type": "知识点"
+    },
+    {
+      "name": "套接字通信",
+      "node_type": "知识点"
+    },
+    {
+      "name": "内存管理",
+      "node_type": "知识点"
+    },
+    {
+      "name": "连续分配",
+      "node_type": "知识点"
+    },
+    {
+      "name": "固定分区",
+      "node_type": "知识点"
+    },
+    {
+      "name": "动态分区",
+      "node_type": "知识点"
+    },
+    {
+      "name": "碎片问题",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分页机制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "页表结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "快表TLB",
+      "node_type": "知识点"
+    },
+    {
+      "name": "多级页表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "分段与段页式",
+      "node_type": "知识点"
+    },
+    {
+      "name": "段表结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "段页式机制",
+      "node_type": "知识点"
+    },
+    {
+      "name": "虚拟内存",
+      "node_type": "知识点"
+    },
+    {
+      "name": "请求调页",
+      "node_type": "知识点"
+    },
+    {
+      "name": "页面置换算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "工作集模型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "抖动现象",
+      "node_type": "知识点"
+    },
+    {
+      "name": "页面置换模拟实验",
+      "node_type": "活动"
+    },
+    {
+      "name": "FIFO与LRU",
+      "node_type": "活动"
+    },
+    {
+      "name": "缺页率统计",
+      "node_type": "活动"
+    },
+    {
+      "name": "文件系统",
+      "node_type": "知识点"
+    },
+    {
+      "name": "文件概念",
+      "node_type": "知识点"
+    },
+    {
+      "name": "文件属性",
+      "node_type": "知识点"
+    },
+    {
+      "name": "文件类型",
+      "node_type": "知识点"
+    },
+    {
+      "name": "访问方式",
+      "node_type": "知识点"
+    },
+    {
+      "name": "目录结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "单级目录",
+      "node_type": "知识点"
+    },
+    {
+      "name": "树形目录",
+      "node_type": "知识点"
+    },
+    {
+      "name": "图状目录",
+      "node_type": "知识点"
+    },
+    {
+      "name": "文件存储实现",
+      "node_type": "知识点"
+    },
+    {
+      "name": "链接分配",
+      "node_type": "知识点"
+    },
+    {
+      "name": "索引分配",
+      "node_type": "知识点"
+    },
+    {
+      "name": "空闲空间管理",
+      "node_type": "知识点"
+    },
+    {
+      "name": "位示图法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "空闲链表",
+      "node_type": "知识点"
+    },
+    {
+      "name": "典型文件系统",
+      "node_type": "案例"
+    },
+    {
+      "name": "FAT32剖析",
+      "node_type": "案例"
+    },
+    {
+      "name": "Ext4设计",
+      "node_type": "案例"
+    },
+    {
+      "name": "NTFS机制",
+      "node_type": "案例"
+    },
+    {
+      "name": "设备管理",
+      "node_type": "知识点"
+    },
+    {
+      "name": "IO系统结构",
+      "node_type": "知识点"
+    },
+    {
+      "name": "设备控制器",
+      "node_type": "知识点"
+    },
+    {
+      "name": "IO通道",
+      "node_type": "知识点"
+    },
+    {
+      "name": "IO控制方式",
+      "node_type": "知识点"
+    },
+    {
+      "name": "程序查询",
+      "node_type": "知识点"
+    },
+    {
+      "name": "中断驱动",
+      "node_type": "知识点"
+    },
+    {
+      "name": "DMA方式",
+      "node_type": "知识点"
+    },
+    {
+      "name": "缓冲与假脱机",
+      "node_type": "知识点"
+    },
+    {
+      "name": "单双缓冲",
+      "node_type": "知识点"
+    },
+    {
+      "name": "缓冲池",
+      "node_type": "知识点"
+    },
+    {
+      "name": "SPOOLing技术",
+      "node_type": "知识点"
+    },
+    {
+      "name": "磁盘调度",
+      "node_type": "知识点"
+    },
+    {
+      "name": "最短寻道",
+      "node_type": "知识点"
+    },
+    {
+      "name": "电梯算法",
+      "node_type": "知识点"
+    },
+    {
+      "name": "磁盘调度仿真",
+      "node_type": "活动"
+    },
+    {
+      "name": "寻道长度比较",
+      "node_type": "活动"
+    },
+    {
+      "name": "算法性能分析",
+      "node_type": "活动"
+    }
+  ],
+  "edges": [
+    {
+      "source": "计算机网络",
+      "target": "OSI七层模型",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "TCP/IP协议",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "IP地址与子网",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "物理层与数据链路层",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "网络层与路由",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "传输层TCP/UDP",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "应用层协议",
+      "label": "包含"
+    },
+    {
+      "source": "计算机网络",
+      "target": "网络安全",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "计算机系统概论",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "数据的表示与运算",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "存储系统",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "指令系统",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "中央处理器",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "总线结构",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "输入输出系统",
+      "label": "包含"
+    },
+    {
+      "source": "计算机组成原理",
+      "target": "流水线技术",
+      "label": "包含"
+    },
+    {
+      "source": "TCP/IP协议",
+      "target": "三次握手",
+      "label": "包含"
+    },
+    {
+      "source": "三次握手",
+      "target": "SYN/ACK 交互流程",
+      "label": "包含"
+    },
+    {
+      "source": "三次握手",
+      "target": "半连接队列",
+      "label": "包含"
+    },
+    {
+      "source": "TCP/IP协议",
+      "target": "四次挥手",
+      "label": "包含"
+    },
+    {
+      "source": "四次挥手",
+      "target": "TIME_WAIT 状态",
+      "label": "包含"
+    },
+    {
+      "source": "四次挥手",
+      "target": "CLOSE_WAIT 状态",
+      "label": "包含"
+    },
+    {
+      "source": "TCP/IP协议",
+      "target": "流量控制",
+      "label": "包含"
+    },
+    {
+      "source": "流量控制",
+      "target": "滑动窗口",
+      "label": "包含"
+    },
+    {
+      "source": "TCP/IP协议",
+      "target": "拥塞控制",
+      "label": "包含"
+    },
+    {
+      "source": "拥塞控制",
+      "target": "慢启动",
+      "label": "包含"
+    },
+    {
+      "source": "拥塞控制",
+      "target": "拥塞避免",
+      "label": "包含"
+    },
+    {
+      "source": "拥塞控制",
+      "target": "快重传与快恢复",
+      "label": "包含"
+    },
+    {
+      "source": "IP地址与子网",
+      "target": "CIDR 无类别域间路由",
+      "label": "包含"
+    },
+    {
+      "source": "CIDR 无类别域间路由",
+      "target": "前缀聚合",
+      "label": "包含"
+    },
+    {
+      "source": "IP地址与子网",
+      "target": "子网划分示例",
+      "label": "包含"
+    },
+    {
+      "source": "子网划分示例",
+      "target": "VLSM 变长子网",
+      "label": "包含"
+    },
+    {
+      "source": "IP地址与子网",
+      "target": "NAT 网络地址转换",
+      "label": "包含"
+    },
+    {
+      "source": "NAT 网络地址转换",
+      "target": "静态 NAT",
+      "label": "包含"
+    },
+    {
+      "source": "NAT 网络地址转换",
+      "target": "动态 NAT",
+      "label": "包含"
+    },
+    {
+      "source": "NAT 网络地址转换",
+      "target": "PAT 端口复用",
+      "label": "包含"
+    },
+    {
+      "source": "网络安全",
+      "target": "对称加密",
+      "label": "包含"
+    },
+    {
+      "source": "对称加密",
+      "target": "AES",
+      "label": "包含"
+    },
+    {
+      "source": "对称加密",
+      "target": "DES",
+      "label": "包含"
+    },
+    {
+      "source": "网络安全",
+      "target": "非对称加密",
+      "label": "包含"
+    },
+    {
+      "source": "非对称加密",
+      "target": "RSA",
+      "label": "包含"
+    },
+    {
+      "source": "非对称加密",
+      "target": "ECC 椭圆曲线",
+      "label": "包含"
+    },
+    {
+      "source": "网络安全",
+      "target": "数字证书",
+      "label": "包含"
+    },
+    {
+      "source": "数字证书",
+      "target": "X.509 证书",
+      "label": "包含"
+    },
+    {
+      "source": "数字证书",
+      "target": "CA 证书链",
+      "label": "包含"
+    },
+    {
+      "source": "中央处理器",
+      "target": "运算器",
+      "label": "包含"
+    },
+    {
+      "source": "运算器",
+      "target": "ALU 算术逻辑单元",
+      "label": "包含"
+    },
+    {
+      "source": "运算器",
+      "target": "累加器",
+      "label": "包含"
+    },
+    {
+      "source": "中央处理器",
+      "target": "控制器",
+      "label": "包含"
+    },
+    {
+      "source": "控制器",
+      "target": "硬布线控制器",
+      "label": "包含"
+    },
+    {
+      "source": "控制器",
+      "target": "微程序控制器",
+      "label": "包含"
+    },
+    {
+      "source": "中央处理器",
+      "target": "寄存器组",
+      "label": "包含"
+    },
+    {
+      "source": "寄存器组",
+      "target": "通用寄存器",
+      "label": "包含"
+    },
+    {
+      "source": "寄存器组",
+      "target": "程序计数器 PC",
+      "label": "包含"
+    },
+    {
+      "source": "寄存器组",
+      "target": "指令寄存器 IR",
+      "label": "包含"
+    },
+    {
+      "source": "存储系统",
+      "target": "Cache 高速缓存",
+      "label": "包含"
+    },
+    {
+      "source": "Cache 高速缓存",
+      "target": "直接映射",
+      "label": "包含"
+    },
+    {
+      "source": "Cache 高速缓存",
+      "target": "组相联映射",
+      "label": "包含"
+    },
+    {
+      "source": "Cache 高速缓存",
+      "target": "替换算法",
+      "label": "包含"
+    },
+    {
+      "source": "存储系统",
+      "target": "主存",
+      "label": "包含"
+    },
+    {
+      "source": "主存",
+      "target": "DRAM",
+      "label": "包含"
+    },
+    {
+      "source": "主存",
+      "target": "SRAM",
+      "label": "包含"
+    },
+    {
+      "source": "存储系统",
+      "target": "辅存",
+      "label": "包含"
+    },
+    {
+      "source": "辅存",
+      "target": "磁盘",
+      "label": "包含"
+    },
+    {
+      "source": "辅存",
+      "target": "固态硬盘 SSD",
+      "label": "包含"
+    },
+    {
+      "source": "流水线技术",
+      "target": "流水线冒险",
+      "label": "包含"
+    },
+    {
+      "source": "流水线冒险",
+      "target": "结构冒险",
+      "label": "包含"
+    },
+    {
+      "source": "流水线冒险",
+      "target": "数据冒险",
+      "label": "包含"
+    },
+    {
+      "source": "流水线冒险",
+      "target": "控制冒险",
+      "label": "包含"
+    },
+    {
+      "source": "流水线技术",
+      "target": "分支预测",
+      "label": "包含"
+    },
+    {
+      "source": "分支预测",
+      "target": "静态预测",
+      "label": "包含"
+    },
+    {
+      "source": "分支预测",
+      "target": "动态预测",
+      "label": "包含"
+    },
+    {
+      "source": "流水线技术",
+      "target": "乱序执行",
+      "label": "包含"
+    },
+    {
+      "source": "乱序执行",
+      "target": "Tomasulo 算法",
+      "label": "包含"
+    },
+    {
+      "source": "乱序执行",
+      "target": "重排序缓冲",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "绪论与基础",
+      "label": "包含"
+    },
+    {
+      "source": "绪论与基础",
+      "target": "基本概念",
+      "label": "包含"
+    },
+    {
+      "source": "基本概念",
+      "target": "数据与数据元素",
+      "label": "包含"
+    },
+    {
+      "source": "基本概念",
+      "target": "数据类型",
+      "label": "包含"
+    },
+    {
+      "source": "基本概念",
+      "target": "抽象数据类型",
+      "label": "包含"
+    },
+    {
+      "source": "绪论与基础",
+      "target": "算法定义",
+      "label": "包含"
+    },
+    {
+      "source": "算法定义",
+      "target": "算法特性",
+      "label": "包含"
+    },
+    {
+      "source": "算法定义",
+      "target": "算法设计要求",
+      "label": "包含"
+    },
+    {
+      "source": "算法定义",
+      "target": "伪代码描述",
+      "label": "包含"
+    },
+    {
+      "source": "绪论与基础",
+      "target": "复杂度分析",
+      "label": "包含"
+    },
+    {
+      "source": "复杂度分析",
+      "target": "时间复杂度",
+      "label": "包含"
+    },
+    {
+      "source": "复杂度分析",
+      "target": "空间复杂度",
+      "label": "包含"
+    },
+    {
+      "source": "复杂度分析",
+      "target": "大O记号",
+      "label": "包含"
+    },
+    {
+      "source": "复杂度分析",
+      "target": "求阶乘复杂度分析",
+      "label": "包含"
+    },
+    {
+      "source": "绪论与基础",
+      "target": "存储结构",
+      "label": "包含"
+    },
+    {
+      "source": "存储结构",
+      "target": "顺序存储",
+      "label": "包含"
+    },
+    {
+      "source": "存储结构",
+      "target": "链式存储",
+      "label": "包含"
+    },
+    {
+      "source": "存储结构",
+      "target": "索引存储",
+      "label": "包含"
+    },
+    {
+      "source": "存储结构",
+      "target": "散列存储",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "线性表",
+      "label": "包含"
+    },
+    {
+      "source": "线性表",
+      "target": "线性表定义",
+      "label": "包含"
+    },
+    {
+      "source": "线性表定义",
+      "target": "逻辑结构特征",
+      "label": "包含"
+    },
+    {
+      "source": "线性表定义",
+      "target": "基本运算",
+      "label": "包含"
+    },
+    {
+      "source": "线性表",
+      "target": "顺序表",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表",
+      "target": "顺序存储实现",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表",
+      "target": "插入与删除",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表",
+      "target": "随机访问",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表",
+      "target": "通讯录管理",
+      "label": "包含"
+    },
+    {
+      "source": "线性表",
+      "target": "链表",
+      "label": "包含"
+    },
+    {
+      "source": "链表",
+      "target": "单链表",
+      "label": "包含"
+    },
+    {
+      "source": "链表",
+      "target": "双向链表",
+      "label": "包含"
+    },
+    {
+      "source": "链表",
+      "target": "循环链表",
+      "label": "包含"
+    },
+    {
+      "source": "链表",
+      "target": "静态链表",
+      "label": "包含"
+    },
+    {
+      "source": "链表",
+      "target": "约瑟夫环问题",
+      "label": "包含"
+    },
+    {
+      "source": "线性表",
+      "target": "顺序表与链表比较",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表与链表比较",
+      "target": "效率对比实验",
+      "label": "包含"
+    },
+    {
+      "source": "顺序表与链表比较",
+      "target": "应用场景讨论",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "栈与队列",
+      "label": "包含"
+    },
+    {
+      "source": "栈与队列",
+      "target": "栈的概念",
+      "label": "包含"
+    },
+    {
+      "source": "栈的概念",
+      "target": "后进先出特性",
+      "label": "包含"
+    },
+    {
+      "source": "栈的概念",
+      "target": "顺序栈",
+      "label": "包含"
+    },
+    {
+      "source": "栈的概念",
+      "target": "链栈",
+      "label": "包含"
+    },
+    {
+      "source": "栈与队列",
+      "target": "栈的应用",
+      "label": "包含"
+    },
+    {
+      "source": "栈的应用",
+      "target": "括号匹配",
+      "label": "包含"
+    },
+    {
+      "source": "栈的应用",
+      "target": "表达式求值",
+      "label": "包含"
+    },
+    {
+      "source": "栈的应用",
+      "target": "递归与栈",
+      "label": "包含"
+    },
+    {
+      "source": "栈的应用",
+      "target": "函数调用栈",
+      "label": "包含"
+    },
+    {
+      "source": "栈与队列",
+      "target": "队列的概念",
+      "label": "包含"
+    },
+    {
+      "source": "队列的概念",
+      "target": "先进先出特性",
+      "label": "包含"
+    },
+    {
+      "source": "队列的概念",
+      "target": "循环队列",
+      "label": "包含"
+    },
+    {
+      "source": "队列的概念",
+      "target": "链队列",
+      "label": "包含"
+    },
+    {
+      "source": "队列的概念",
+      "target": "双端队列",
+      "label": "包含"
+    },
+    {
+      "source": "栈与队列",
+      "target": "队列的应用",
+      "label": "包含"
+    },
+    {
+      "source": "队列的应用",
+      "target": "银行排队模拟",
+      "label": "包含"
+    },
+    {
+      "source": "队列的应用",
+      "target": "打印任务调度",
+      "label": "包含"
+    },
+    {
+      "source": "队列的应用",
+      "target": "广度优先搜索",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "串数组与广义表",
+      "label": "包含"
+    },
+    {
+      "source": "串数组与广义表",
+      "target": "串的定义与存储",
+      "label": "包含"
+    },
+    {
+      "source": "串的定义与存储",
+      "target": "定长顺序串",
+      "label": "包含"
+    },
+    {
+      "source": "串的定义与存储",
+      "target": "堆分配串",
+      "label": "包含"
+    },
+    {
+      "source": "串的定义与存储",
+      "target": "块链串",
+      "label": "包含"
+    },
+    {
+      "source": "串数组与广义表",
+      "target": "串的模式匹配",
+      "label": "包含"
+    },
+    {
+      "source": "串的模式匹配",
+      "target": "朴素匹配算法",
+      "label": "包含"
+    },
+    {
+      "source": "串的模式匹配",
+      "target": "KMP算法",
+      "label": "包含"
+    },
+    {
+      "source": "串的模式匹配",
+      "target": "next数组求解",
+      "label": "包含"
+    },
+    {
+      "source": "串数组与广义表",
+      "target": "多维数组",
+      "label": "包含"
+    },
+    {
+      "source": "多维数组",
+      "target": "行优先存储",
+      "label": "包含"
+    },
+    {
+      "source": "多维数组",
+      "target": "列优先存储",
+      "label": "包含"
+    },
+    {
+      "source": "多维数组",
+      "target": "地址计算",
+      "label": "包含"
+    },
+    {
+      "source": "串数组与广义表",
+      "target": "特殊矩阵压缩",
+      "label": "包含"
+    },
+    {
+      "source": "特殊矩阵压缩",
+      "target": "对称矩阵",
+      "label": "包含"
+    },
+    {
+      "source": "特殊矩阵压缩",
+      "target": "三角矩阵",
+      "label": "包含"
+    },
+    {
+      "source": "特殊矩阵压缩",
+      "target": "稀疏矩阵三元组",
+      "label": "包含"
+    },
+    {
+      "source": "特殊矩阵压缩",
+      "target": "十字链表",
+      "label": "包含"
+    },
+    {
+      "source": "串数组与广义表",
+      "target": "广义表",
+      "label": "包含"
+    },
+    {
+      "source": "广义表",
+      "target": "表头表尾",
+      "label": "包含"
+    },
+    {
+      "source": "广义表",
+      "target": "递归定义",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "树与二叉树",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "树的基本概念",
+      "label": "包含"
+    },
+    {
+      "source": "树的基本概念",
+      "target": "结点与度",
+      "label": "包含"
+    },
+    {
+      "source": "树的基本概念",
+      "target": "层次与深度",
+      "label": "包含"
+    },
+    {
+      "source": "树的基本概念",
+      "target": "树的性质",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "二叉树",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树",
+      "target": "满二叉树",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树",
+      "target": "完全二叉树",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树",
+      "target": "顺序存储",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树",
+      "target": "二叉链表",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "二叉树遍历",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树遍历",
+      "target": "先序遍历",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树遍历",
+      "target": "中序遍历",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树遍历",
+      "target": "后序遍历",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树遍历",
+      "target": "层序遍历",
+      "label": "包含"
+    },
+    {
+      "source": "二叉树遍历",
+      "target": "遍历序列恢复树",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "线索二叉树",
+      "label": "包含"
+    },
+    {
+      "source": "线索二叉树",
+      "target": "线索化过程",
+      "label": "包含"
+    },
+    {
+      "source": "线索二叉树",
+      "target": "中序线索",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "树与森林",
+      "label": "包含"
+    },
+    {
+      "source": "树与森林",
+      "target": "树的存储",
+      "label": "包含"
+    },
+    {
+      "source": "树与森林",
+      "target": "树与二叉树转换",
+      "label": "包含"
+    },
+    {
+      "source": "树与森林",
+      "target": "森林遍历",
+      "label": "包含"
+    },
+    {
+      "source": "树与二叉树",
+      "target": "哈夫曼树",
+      "label": "包含"
+    },
+    {
+      "source": "哈夫曼树",
+      "target": "带权路径长度",
+      "label": "包含"
+    },
+    {
+      "source": "哈夫曼树",
+      "target": "哈夫曼编码",
+      "label": "包含"
+    },
+    {
+      "source": "哈夫曼树",
+      "target": "文本压缩实验",
+      "label": "包含"
+    },
+    {
+      "source": "数据结构",
+      "target": "图",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "图的基本概念",
+      "label": "包含"
+    },
+    {
+      "source": "图的基本概念",
+      "target": "有向图与无向图",
+      "label": "包含"
+    },
+    {
+      "source": "图的基本概念",
+      "target": "连通与强连通",
+      "label": "包含"
+    },
+    {
+      "source": "图的基本概念",
+      "target": "度与路径",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "图的存储结构",
+      "label": "包含"
+    },
+    {
+      "source": "图的存储结构",
+      "target": "邻接矩阵",
+      "label": "包含"
+    },
+    {
+      "source": "图的存储结构",
+      "target": "邻接表",
+      "label": "包含"
+    },
+    {
+      "source": "图的存储结构",
+      "target": "十字链表",
+      "label": "包含"
+    },
+    {
+      "source": "图的存储结构",
+      "target": "邻接多重表",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "图的遍历",
+      "label": "包含"
+    },
+    {
+      "source": "图的遍历",
+      "target": "深度优先搜索",
+      "label": "包含"
+    },
+    {
+      "source": "图的遍历",
+      "target": "广度优先搜索",
+      "label": "包含"
+    },
+    {
+      "source": "图的遍历",
+      "target": "迷宫寻路",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "最小生成树",
+      "label": "包含"
+    },
+    {
+      "source": "最小生成树",
+      "target": "Prim算法",
+      "label": "包含"
+    },
+    {
+      "source": "最小生成树",
+      "target": "Kruskal算法",
+      "label": "包含"
+    },
+    {
+      "source": "最小生成树",
+      "target": "网络布线规划",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "最短路径",
+      "label": "包含"
+    },
+    {
+      "source": "最短路径",
+      "target": "Dijkstra算法",
+      "label": "包含"
+    },
+    {
+      "source": "最短路径",
+      "target": "Floyd算法",
+      "label": "包含"
+    },
+    {
+      "source": "最短路径",
+      "target": "地图导航模拟",
+      "label": "包含"
+    },
+    {
+      "source": "图",
+      "target": "拓扑与关键路径",
+      "label": "包含"
+    },
+    {
+      "source": "拓扑与关键路径",
+      "target": "AOV网",
+      "label": "包含"
+    },
+    {
+      "source": "拓扑与关键路径",
+      "target": "拓扑排序",
+      "label": "包含"
+    },
+    {
+      "source": "拓扑与关键路径",
+      "target": "AOE网",
+      "label": "包含"
+    },
+    {
+      "source": "拓扑与关键路径",
+      "target": "关键路径",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "操作系统概述",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统概述",
+      "target": "操作系统定义",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统定义",
+      "target": "资源管理者",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统定义",
+      "target": "用户接口",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统定义",
+      "target": "虚拟机视角",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统概述",
+      "target": "发展历程",
+      "label": "包含"
+    },
+    {
+      "source": "发展历程",
+      "target": "批处理系统",
+      "label": "包含"
+    },
+    {
+      "source": "发展历程",
+      "target": "分时系统",
+      "label": "包含"
+    },
+    {
+      "source": "发展历程",
+      "target": "实时系统",
+      "label": "包含"
+    },
+    {
+      "source": "发展历程",
+      "target": "分布式系统",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统概述",
+      "target": "系统结构",
+      "label": "包含"
+    },
+    {
+      "source": "系统结构",
+      "target": "单体结构",
+      "label": "包含"
+    },
+    {
+      "source": "系统结构",
+      "target": "微内核结构",
+      "label": "包含"
+    },
+    {
+      "source": "系统结构",
+      "target": "分层结构",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统概述",
+      "target": "典型操作系统",
+      "label": "包含"
+    },
+    {
+      "source": "典型操作系统",
+      "target": "Linux内核剖析",
+      "label": "包含"
+    },
+    {
+      "source": "典型操作系统",
+      "target": "Windows体系",
+      "label": "包含"
+    },
+    {
+      "source": "典型操作系统",
+      "target": "鸿蒙系统",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "进程与线程",
+      "label": "包含"
+    },
+    {
+      "source": "进程与线程",
+      "target": "进程概念",
+      "label": "包含"
+    },
+    {
+      "source": "进程概念",
+      "target": "进程控制块",
+      "label": "包含"
+    },
+    {
+      "source": "进程概念",
+      "target": "进程状态转换",
+      "label": "包含"
+    },
+    {
+      "source": "进程概念",
+      "target": "进程创建终止",
+      "label": "包含"
+    },
+    {
+      "source": "进程与线程",
+      "target": "线程机制",
+      "label": "包含"
+    },
+    {
+      "source": "线程机制",
+      "target": "用户级线程",
+      "label": "包含"
+    },
+    {
+      "source": "线程机制",
+      "target": "内核级线程",
+      "label": "包含"
+    },
+    {
+      "source": "线程机制",
+      "target": "线程池模型",
+      "label": "包含"
+    },
+    {
+      "source": "进程与线程",
+      "target": "处理机调度",
+      "label": "包含"
+    },
+    {
+      "source": "处理机调度",
+      "target": "先来先服务",
+      "label": "包含"
+    },
+    {
+      "source": "处理机调度",
+      "target": "短作业优先",
+      "label": "包含"
+    },
+    {
+      "source": "处理机调度",
+      "target": "时间片轮转",
+      "label": "包含"
+    },
+    {
+      "source": "处理机调度",
+      "target": "多级反馈队列",
+      "label": "包含"
+    },
+    {
+      "source": "进程与线程",
+      "target": "调度算法对比实验",
+      "label": "包含"
+    },
+    {
+      "source": "调度算法对比实验",
+      "target": "计算平均周转",
+      "label": "包含"
+    },
+    {
+      "source": "调度算法对比实验",
+      "target": "可视化甘特图",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "进程同步与通信",
+      "label": "包含"
+    },
+    {
+      "source": "进程同步与通信",
+      "target": "临界区问题",
+      "label": "包含"
+    },
+    {
+      "source": "临界区问题",
+      "target": "互斥条件",
+      "label": "包含"
+    },
+    {
+      "source": "临界区问题",
+      "target": "忙等待现象",
+      "label": "包含"
+    },
+    {
+      "source": "进程同步与通信",
+      "target": "同步原语",
+      "label": "包含"
+    },
+    {
+      "source": "同步原语",
+      "target": "信号量机制",
+      "label": "包含"
+    },
+    {
+      "source": "同步原语",
+      "target": "管程机制",
+      "label": "包含"
+    },
+    {
+      "source": "同步原语",
+      "target": "条件变量",
+      "label": "包含"
+    },
+    {
+      "source": "进程同步与通信",
+      "target": "经典同步问题",
+      "label": "包含"
+    },
+    {
+      "source": "经典同步问题",
+      "target": "生产者消费者",
+      "label": "包含"
+    },
+    {
+      "source": "经典同步问题",
+      "target": "哲学家就餐",
+      "label": "包含"
+    },
+    {
+      "source": "经典同步问题",
+      "target": "读者写者问题",
+      "label": "包含"
+    },
+    {
+      "source": "进程同步与通信",
+      "target": "死锁处理",
+      "label": "包含"
+    },
+    {
+      "source": "死锁处理",
+      "target": "死锁四条件",
+      "label": "包含"
+    },
+    {
+      "source": "死锁处理",
+      "target": "银行家算法",
+      "label": "包含"
+    },
+    {
+      "source": "死锁处理",
+      "target": "死锁检测恢复",
+      "label": "包含"
+    },
+    {
+      "source": "进程同步与通信",
+      "target": "进程通信方式",
+      "label": "包含"
+    },
+    {
+      "source": "进程通信方式",
+      "target": "管道与消息",
+      "label": "包含"
+    },
+    {
+      "source": "进程通信方式",
+      "target": "共享内存",
+      "label": "包含"
+    },
+    {
+      "source": "进程通信方式",
+      "target": "套接字通信",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "内存管理",
+      "label": "包含"
+    },
+    {
+      "source": "内存管理",
+      "target": "连续分配",
+      "label": "包含"
+    },
+    {
+      "source": "连续分配",
+      "target": "固定分区",
+      "label": "包含"
+    },
+    {
+      "source": "连续分配",
+      "target": "动态分区",
+      "label": "包含"
+    },
+    {
+      "source": "连续分配",
+      "target": "碎片问题",
+      "label": "包含"
+    },
+    {
+      "source": "内存管理",
+      "target": "分页机制",
+      "label": "包含"
+    },
+    {
+      "source": "分页机制",
+      "target": "页表结构",
+      "label": "包含"
+    },
+    {
+      "source": "分页机制",
+      "target": "快表TLB",
+      "label": "包含"
+    },
+    {
+      "source": "分页机制",
+      "target": "多级页表",
+      "label": "包含"
+    },
+    {
+      "source": "内存管理",
+      "target": "分段与段页式",
+      "label": "包含"
+    },
+    {
+      "source": "分段与段页式",
+      "target": "段表结构",
+      "label": "包含"
+    },
+    {
+      "source": "分段与段页式",
+      "target": "段页式机制",
+      "label": "包含"
+    },
+    {
+      "source": "内存管理",
+      "target": "虚拟内存",
+      "label": "包含"
+    },
+    {
+      "source": "虚拟内存",
+      "target": "请求调页",
+      "label": "包含"
+    },
+    {
+      "source": "虚拟内存",
+      "target": "页面置换算法",
+      "label": "包含"
+    },
+    {
+      "source": "虚拟内存",
+      "target": "工作集模型",
+      "label": "包含"
+    },
+    {
+      "source": "虚拟内存",
+      "target": "抖动现象",
+      "label": "包含"
+    },
+    {
+      "source": "内存管理",
+      "target": "页面置换模拟实验",
+      "label": "包含"
+    },
+    {
+      "source": "页面置换模拟实验",
+      "target": "FIFO与LRU",
+      "label": "包含"
+    },
+    {
+      "source": "页面置换模拟实验",
+      "target": "缺页率统计",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "文件系统",
+      "label": "包含"
+    },
+    {
+      "source": "文件系统",
+      "target": "文件概念",
+      "label": "包含"
+    },
+    {
+      "source": "文件概念",
+      "target": "文件属性",
+      "label": "包含"
+    },
+    {
+      "source": "文件概念",
+      "target": "文件类型",
+      "label": "包含"
+    },
+    {
+      "source": "文件概念",
+      "target": "访问方式",
+      "label": "包含"
+    },
+    {
+      "source": "文件系统",
+      "target": "目录结构",
+      "label": "包含"
+    },
+    {
+      "source": "目录结构",
+      "target": "单级目录",
+      "label": "包含"
+    },
+    {
+      "source": "目录结构",
+      "target": "树形目录",
+      "label": "包含"
+    },
+    {
+      "source": "目录结构",
+      "target": "图状目录",
+      "label": "包含"
+    },
+    {
+      "source": "文件系统",
+      "target": "文件存储实现",
+      "label": "包含"
+    },
+    {
+      "source": "文件存储实现",
+      "target": "连续分配",
+      "label": "包含"
+    },
+    {
+      "source": "文件存储实现",
+      "target": "链接分配",
+      "label": "包含"
+    },
+    {
+      "source": "文件存储实现",
+      "target": "索引分配",
+      "label": "包含"
+    },
+    {
+      "source": "文件系统",
+      "target": "空闲空间管理",
+      "label": "包含"
+    },
+    {
+      "source": "空闲空间管理",
+      "target": "位示图法",
+      "label": "包含"
+    },
+    {
+      "source": "空闲空间管理",
+      "target": "空闲链表",
+      "label": "包含"
+    },
+    {
+      "source": "文件系统",
+      "target": "典型文件系统",
+      "label": "包含"
+    },
+    {
+      "source": "典型文件系统",
+      "target": "FAT32剖析",
+      "label": "包含"
+    },
+    {
+      "source": "典型文件系统",
+      "target": "Ext4设计",
+      "label": "包含"
+    },
+    {
+      "source": "典型文件系统",
+      "target": "NTFS机制",
+      "label": "包含"
+    },
+    {
+      "source": "操作系统",
+      "target": "设备管理",
+      "label": "包含"
+    },
+    {
+      "source": "设备管理",
+      "target": "IO系统结构",
+      "label": "包含"
+    },
+    {
+      "source": "IO系统结构",
+      "target": "设备控制器",
+      "label": "包含"
+    },
+    {
+      "source": "IO系统结构",
+      "target": "IO通道",
+      "label": "包含"
+    },
+    {
+      "source": "IO系统结构",
+      "target": "总线结构",
+      "label": "包含"
+    },
+    {
+      "source": "设备管理",
+      "target": "IO控制方式",
+      "label": "包含"
+    },
+    {
+      "source": "IO控制方式",
+      "target": "程序查询",
+      "label": "包含"
+    },
+    {
+      "source": "IO控制方式",
+      "target": "中断驱动",
+      "label": "包含"
+    },
+    {
+      "source": "IO控制方式",
+      "target": "DMA方式",
+      "label": "包含"
+    },
+    {
+      "source": "设备管理",
+      "target": "缓冲与假脱机",
+      "label": "包含"
+    },
+    {
+      "source": "缓冲与假脱机",
+      "target": "单双缓冲",
+      "label": "包含"
+    },
+    {
+      "source": "缓冲与假脱机",
+      "target": "缓冲池",
+      "label": "包含"
+    },
+    {
+      "source": "缓冲与假脱机",
+      "target": "SPOOLing技术",
+      "label": "包含"
+    },
+    {
+      "source": "设备管理",
+      "target": "磁盘调度",
+      "label": "包含"
+    },
+    {
+      "source": "磁盘调度",
+      "target": "先来先服务",
+      "label": "包含"
+    },
+    {
+      "source": "磁盘调度",
+      "target": "最短寻道",
+      "label": "包含"
+    },
+    {
+      "source": "磁盘调度",
+      "target": "电梯算法",
+      "label": "包含"
+    },
+    {
+      "source": "设备管理",
+      "target": "磁盘调度仿真",
+      "label": "包含"
+    },
+    {
+      "source": "磁盘调度仿真",
+      "target": "寻道长度比较",
+      "label": "包含"
+    },
+    {
+      "source": "磁盘调度仿真",
+      "target": "算法性能分析",
+      "label": "包含"
+    }
+  ]
+}

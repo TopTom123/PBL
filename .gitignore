@@ -1,0 +1,55 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+# NOTE: we deliberately do NOT ignore `lib/` / `lib64/` at the repo root.
+# They are part of the official GitHub Python template (meant to catch
+# virtualenv install dirs), but this project's `lib/` holds runtime
+# assets — vis-network + tom-select bundles that the pyvis iframe
+# loads offline. Ignoring them breaks a fresh clone (graph iframe
+# shows up blank). Virtualenv `lib/` folders are still excluded via
+# the `venv/`, `ENV/`, `env/` rules below.
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/*.db
+data/.db_path
+logs/*.log
+outputs/*.html
+.env
+
+# Backup files
+*.bak
+
+# App log in data dir
+data/app.log
